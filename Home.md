@@ -85,9 +85,6 @@ During initialization, the class loads the exome and imputation datasets, perfor
 ```python
 jc = JointCalledSet(exo_path, imp_path, output_directory)
 
-# Export merged dataset as VCF
-jc.export_table('vcf', file_name_prefix='merged_dataset')
-
 # Split multi-allelic variants
 jc.split_multi()
 
@@ -99,8 +96,11 @@ jc.calc_overlap(output_name='overlapping_variants')
 
 # Save log
 jc.save_log()
+
+# Export merged dataset as VCF
+jc.export_table('vcf', file_name_prefix='merged_dataset')
 ```
 
-This example demonstrates how to create a `JointCalledSet` instance, export the merged dataset as a VCF file, split multi-allelic variants, calculate concordance and export the results, calculate the overlap between datasets and export the list of overlapping variants, and finally, save the log file.
+This example demonstrates how to create a `JointCalledSet` instance, export the merged dataset as a VCF file, split multi-allelic variants, calculate concordance and export the results, calculate the overlap between datasets and export the list of overlapping variants, and save the log file.
 
-For more detailed information on each method and its arguments, please refer to the docstrings in the source code.
+For more detailed information on each method and its arguments, please refer to the docstrings in the source code. This script is very much a work in progress, and any feedback would be greatly appreciated!
